@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Preview: HTML pages carry noindex; do not block crawling of that directive.
